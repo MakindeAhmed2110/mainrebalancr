@@ -1,0 +1,11 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+.venv/
+.env
+/backend/.env
+/frontend/.env
+
+# Add other exclusions as needed... 
